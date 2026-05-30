@@ -20,6 +20,91 @@
 
 ---
 
+## 📱 Live Portfolio & Deployed Applications
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.alhadabagroup.retailxreports">
+        <img src="https://placehold.co/120x120/0D1117/00F7FF.png?text=RetailX+Report" width="120px;" alt="RetailX Report"/><br />
+        <b>RetailX Report</b>
+      </a><br />
+      <sub>B2B Analytics & ERP</sub><br />
+      <a href="https://apps.apple.com/sa/app/retailx-report/id6504008914"><img src="https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.alhadabagroup.retailxreports"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" /></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://apps.apple.com/sa/app/retailx-vansale/id6504086576">
+        <img src="https://placehold.co/120x120/0D1117/00F7FF.png?text=RetailX+Vansale" width="120px;" alt="RetailX Vansale"/><br />
+        <b>RetailX Vansale</b>
+      </a><br />
+      <sub>Enterprise Van Sales</sub><br />
+      <a href="https://apps.apple.com/sa/app/retailx-vansale/id6504086576"><img src="https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white" /></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.alhadabagroup.marjan">
+        <img src="https://placehold.co/120x120/0D1117/00F7FF.png?text=Nujoom+Marjan" width="120px;" alt="Nujoom Marjan"/><br />
+        <b>Nujoom Marjan</b>
+      </a><br />
+      <sub>B2C E-Commerce</sub><br />
+      <a href="https://apps.apple.com/sa/app/nujoom-marjan/id6755328454"><img src="https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.alhadabagroup.marjan"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" /></a>
+    </td>
+  </tr>
+  
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.alhadabagroup.sadad">
+        <img src="https://placehold.co/120x120/0D1117/00F7FF.png?text=Al+Sadad" width="120px;" alt="Al Sadad Family"/><br />
+        <b>Al Sadad Family</b>
+      </a><br />
+      <sub>Retail Shopping Ecosystem</sub><br />
+      <a href="https://apps.apple.com/sa/app/al-sadad-family/id6756993384"><img src="https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.alhadabagroup.sadad"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" /></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.alhadabagroup.foodzone">
+        <img src="https://placehold.co/120x120/0D1117/00F7FF.png?text=Food+Zone" width="120px;" alt="Food Zone Supermarket"/><br />
+        <b>Food Zone Supermarket</b>
+      </a><br />
+      <sub>Grocery Delivery Platform</sub><br />
+      <a href="https://apps.apple.com/sa/app/food-zone-supermarket/id6742651918"><img src="https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.alhadabagroup.foodzone"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" /></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.fcpdeveloperstudio.naadix">
+        <img src="https://placehold.co/120x120/0D1117/00F7FF.png?text=Naadix" width="120px;" alt="Naadix Radio"/><br />
+        <b>Naadix</b>
+      </a><br />
+      <sub>Live Radio Streaming</sub><br />
+      <a href="https://play.google.com/store/apps/details?id=com.fcpdeveloperstudio.naadix"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" /></a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.fcpdeveloperstudio.vpnapp">
+        <img src="https://placehold.co/120x120/0D1117/00F7FF.png?text=FCP+VPN" width="120px;" alt="FCP VPN"/><br />
+        <b>FCP VPN</b>
+      </a><br />
+      <sub>Secure Tunneling Utility</sub><br />
+      <a href="https://play.google.com/store/apps/details?id=com.fcpdeveloperstudio.vpnapp"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" /></a>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://placehold.co/120x120/0D1117/512BD4.png?text=MockNode" width="120px;" alt="MockNode BaaS"/><br />
+      <b>MockNode</b><br />
+      <sub>Backend-as-a-Service (WIP)</sub><br />
+      <img src="https://img.shields.io/badge/Infrastructure-Building-blue?style=flat" />
+    </td>
+    <td align="center" width="33%">
+      <img src="https://placehold.co/120x120/0D1117/512BD4.png?text=AI+Resume" width="120px;" alt="AI Resume Filter"/><br />
+      <b>AI Resume Engine</b><br />
+      <sub>ASP.NET AI Integration (WIP)</sub><br />
+      <img src="https://img.shields.io/badge/AI_Model-Training-orange?style=flat" />
+    </td>
+  </tr>
+</table>
+
 ## ⚡ Tech Arsenal
 
 ### 💙 Mobile
